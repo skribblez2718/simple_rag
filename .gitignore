@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Root-level node_modules (from global Vite/Caido auto-discovery)
+node_modules/
+
+# Distribution / packaging
+.pyc
+.pyo
+
+# uv
+.uv/
+.python-version
+uv.lock
+uv.lock.bak
+uv.lock.lock
+uv.lock.out
+
+# Testing & coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+.tox/
+.nox/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Environment / secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Application data — keep schema, ignore runtime data
+*.db
+data/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Pi agent work artifacts (not project source)
+.mempalace/
+.pi/
+
+# Runtime dev logs (created by scripts/dev.sh)
+.run-logs/
+*.pid

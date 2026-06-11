@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Simple RAG — local-first, citation-first chat" />
+    <title>Simple RAG</title>
+    <style>
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html, body {
+        height: 100%;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+          Ubuntu, Cantarell, sans-serif;
+        background: var(--bg-primary, #ffffff);
+        color: var(--text-primary, #1a1a1a);
+      }
+      :root {
+        --bg-primary: #ffffff;
+        --bg-secondary: #f5f5f5;
+        --bg-tertiary: #e8e8e8;
+        --text-primary: #1a1a1a;
+        --text-secondary: #666666;
+        --text-tertiary: #999999;
+        --border-color: #e0e0e0;
+        --accent-color: #2563eb;
+        --accent-hover: #1d4ed8;
+        --success-color: #16a34a;
+        --warning-color: #f59e0b;
+        --error-color: #dc2626;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg-primary: #1a1a2e;
+          --bg-secondary: #16213e;
+          --bg-tertiary: #0f3460;
+          --text-primary: #e0e0e0;
+          --text-secondary: #a0a0a0;
+          --text-tertiary: #707070;
+          --border-color: #2a2a4a;
+          --accent-color: #3b82f6;
+          --accent-hover: #60a5fa;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <app-shell></app-shell>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
